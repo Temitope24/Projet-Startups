@@ -57,3 +57,7 @@ df = charger_donnees()
 
 ## Répartition
 (à compléter : qui fait quoi, dates internes)
+
+Esteban: Partie 1: 2.2, 3.1, 3.1 
+          Gestion redaction et presentation finale de la partie 1
+          Gestion redaction des rendus du projet (rapport et presentation)
