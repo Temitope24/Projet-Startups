@@ -57,7 +57,7 @@ df = charger_donnees()
 
 ## Répartition
 (à compléter : qui fait quoi, dates internes)
-
+Lydia : Partie régression logistique — préparation des variables explicatives, construction et entraînement du modèle, analyse des coefficients et des Odds Ratios, évaluation des performances (matrice de confusion, précision, rappel, F1-score) et interprétation des résultats.regression.py : construction, entraînement et interprétation du modèle et test_donnees.py : vérification du chargement et de la qualité des données.
 Esteban: Partie 1: 2.2, 3.1, 3.1 
           Gestion redaction et presentation finale de la partie 1
           Gestion redaction des rendus du projet (rapport et presentation)
