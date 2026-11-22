@@ -19,8 +19,8 @@ Fichier brut : `data/startup data.csv` (jamais modifié). Fichier propre : `data
 - Absent par rapport au sujet : pas de nombre d'employés, pas de valorisation.
 
 ### Cible : succès ou échec
-- `status` et `labels` disent la même chose : 597 `acquired` = `labels` 1, 326 `closed` = `labels` 0, aucun autre croisement.
-- `labels` : moyenne 0,6468, soit 64,7 % de succès.
+- `status` et `labels` disent la même chose : 596 `acquired` = `labels` 1, 326 `closed` = `labels` 0, aucun autre croisement.
+- `labels` : moyenne 0,6464, soit 64,6 % de succès.
 - Toutes les startups sont soit rachetées, soit fermées : aucune « encore en activité ». Dans ce dataset, « succès » veut dire « rachetée ».
 
 ### Cases vides
