@@ -61,3 +61,4 @@ Lydia : Partie régression logistique — préparation des variables explicative
 Esteban: Partie 1: 2.2, 3.1, 3.1 
           Gestion redaction et presentation finale de la partie 1
           Gestion redaction des rendus du projet (rapport et presentation)
+Madina: Conclusion et réflexion stratégique (texte/conclusion.md)
