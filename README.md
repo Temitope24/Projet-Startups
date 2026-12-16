@@ -56,7 +56,7 @@ df = charger_donnees()
 - Chaque graphique est accompagné d'une question de réflexion orientée décision stratégique.
 
 ## Répartition
-(à compléter : qui fait quoi, dates internes)
+Temitope : Partie 0 : découverte et nettoyage des données (01_decouverte.py, 02_nettoyage.py, outils.py, notes_donnees.md : décisions de nettoyage et dictionnaire des colonnes) et Partie 3 : analyse descriptive (descriptive.py : moyenne, médiane, écart type du financement et de la taille de l'équipe, taux de succès, graphiques ; texte/analyse_descriptive.md). Rédaction de l'introduction et de ces deux parties dans le rapport, et présentation orale de l'introduction et de la partie 3.
 Lydia : Partie régression logistique — préparation des variables explicatives, construction et entraînement du modèle, analyse des coefficients et des Odds Ratios, évaluation des performances (matrice de confusion, précision, rappel, F1-score) et interprétation des résultats.regression.py : construction, entraînement et interprétation du modèle et test_donnees.py : vérification du chargement et de la qualité des données.
 Esteban: Partie 1: 2.2, 3.1, 3.1 
           Gestion redaction et presentation finale de la partie 1
